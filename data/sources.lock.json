@@ -1,0 +1,48 @@
+{
+  "admin1": {
+    "bytes": 40726851,
+    "sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson"
+  },
+  "airports": {
+    "bytes": 1217477,
+    "sha256": "28892a892f670f1cf654c62253c6169fdc2504b92c956addb4ac8224f50cebe0",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_airports.geojson"
+  },
+  "hospitals": {
+    "bytes": 251348,
+    "license": "ODbL-1.0",
+    "osm_base": "2026-12-01T09:03:14Z",
+    "query": "[out:json][timeout:300];area[\"ISO3166-1\"=\"EG\"][admin_level=2]->.a;(nwr[\"amenity\"=\"hospital\"](area.a););out center tags;",
+    "sha256": "b1d251a02cca69d27d906f015944d92dddbbdac3a2eb637cf1e5274a9b65801c",
+    "source": "overpass"
+  },
+  "lakes": {
+    "bytes": 5043554,
+    "sha256": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_lakes.geojson"
+  },
+  "populated_places": {
+    "bytes": 4932147,
+    "sha256": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_populated_places_simple.geojson"
+  },
+  "ports": {
+    "bytes": 279075,
+    "sha256": "c5a5028f5187a5e1b9fe7f0fab99804a8be7482099a2365d404fb7e9dd6b5457",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_ports.geojson"
+  },
+  "railway_stations": {
+    "bytes": 209541,
+    "license": "ODbL-1.0",
+    "osm_base": "2026-12-01T09:05:21Z",
+    "query": "[out:json][timeout:300];area[\"ISO3166-1\"=\"EG\"][admin_level=2]->.a;(nwr[\"railway\"=\"station\"](area.a););out center tags;",
+    "sha256": "254852c59ef6707fe854bfe7a7efeaecb206f2c0455b521484e38ca08b98741f",
+    "source": "overpass"
+  },
+  "rivers": {
+    "bytes": 7307743,
+    "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_rivers_lake_centerlines.geojson"
+  }
+}

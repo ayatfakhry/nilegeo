@@ -1,0 +1,119 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "railway_stations-d8a585b91c68",
+  "collection": "railway_stations",
+  "bbox": [
+    25.1460704,
+    23.9722411,
+    33.0076443,
+    31.5723799
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          25.1460704,
+          23.9722411
+        ],
+        [
+          33.0076443,
+          23.9722411
+        ],
+        [
+          33.0076443,
+          31.5723799
+        ],
+        [
+          25.1460704,
+          31.5723799
+        ],
+        [
+          25.1460704,
+          23.9722411
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 406
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/railway_stations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Railway and metro stations (OpenStreetMap, Egypt) (GeoParquet 1.1)",
+      "file:checksum": "1220666e6d8a605b20b427740e68703afb7963ba26c4b90e8a9a411be3c52e6644c4",
+      "file:size": 37824,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "name_en",
+          "type": "string"
+        },
+        {
+          "name": "name_ar",
+          "type": "string"
+        },
+        {
+          "name": "station",
+          "type": "string"
+        },
+        {
+          "name": "operator",
+          "type": "string"
+        },
+        {
+          "name": "osm_type",
+          "type": "string"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 406
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./railway_stations-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "nilegeo",
+  "title": "Nile Basin open geodata",
+  "description": "Validated, versioned vector layers for the Nile Basin.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./populated_places/collection.json",
+      "type": "application/json",
+      "title": "Populated places"
+    },
+    {
+      "rel": "child",
+      "href": "./rivers/collection.json",
+      "type": "application/json",
+      "title": "Rivers and lake centerlines"
+    },
+    {
+      "rel": "child",
+      "href": "./lakes/collection.json",
+      "type": "application/json",
+      "title": "Lakes"
+    },
+    {
+      "rel": "child",
+      "href": "./admin1/collection.json",
+      "type": "application/json",
+      "title": "First-level administrative areas"
+    },
+    {
+      "rel": "child",
+      "href": "./airports/collection.json",
+      "type": "application/json",
+      "title": "Airports"
+    },
+    {
+      "rel": "child",
+      "href": "./ports/collection.json",
+      "type": "application/json",
+      "title": "Ports"
+    },
+    {
+      "rel": "child",
+      "href": "./hospitals/collection.json",
+      "type": "application/json",
+      "title": "Hospitals (OpenStreetMap, Egypt)"
+    },
+    {
+      "rel": "child",
+      "href": "./railway_stations/collection.json",
+      "type": "application/json",
+      "title": "Railway and metro stations (OpenStreetMap, Egypt)"
+    }
+  ]
+}

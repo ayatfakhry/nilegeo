@@ -1,0 +1,72 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "admin1",
+  "title": "First-level administrative areas",
+  "description": "States, provinces and governorates.",
+  "license": "CC0-1.0",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          15.888019,
+          -13.458351,
+          48.939112,
+          35.158904
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-12-01T20:09:15Z",
+          null
+        ]
+      ]
+    }
+  },
+  "providers": [
+    {
+      "name": "Natural Earth",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.naturalearthdata.com"
+    }
+  ],
+  "summaries": {
+    "nilegeo:dataset_version": [
+      "d8a585b91c68"
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./admin1-item.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "title": "Natural Earth licence (CC0-1.0)"
+    }
+  ]
+}

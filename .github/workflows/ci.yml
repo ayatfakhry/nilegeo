@@ -1,0 +1,60 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgis:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_PASSWORD: nilegeo
+          POSTGRES_DB: nile
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d nile" --health-interval 5s --health-retries 20
+    env:
+      NILEGEO_TEST_DSN: postgresql://postgres:nilegeo@localhost:5432/nile
+    strategy:
+      matrix:
+        python: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ matrix.python }}" }
+      - run: pip install -e ".[dev,orchestration]"
+      - run: pytest -q
+      - name: Rebuild from the lock file and compare the content hashes with the shipped dataset
+        run: |
+          mkdir -p /tmp/rebuild
+          cp -r data/snapshots /tmp/rebuild/snapshots
+          cp data/sources.lock.json /tmp/rebuild/sources.lock.json
+          nilegeo --data /tmp/rebuild build
+          diff <(jq -r '.version, (.layers[] | .content_sha256)' /tmp/rebuild/manifest.json) <(jq -r '.version, (.layers[] | .content_sha256)' data/manifest.json)
+          diff /tmp/rebuild/sources.lock.json data/sources.lock.json
+      - name: Load into PostGIS and serve from it
+        run: |
+          nilegeo load-postgis --dsn "$NILEGEO_TEST_DSN"
+          nilegeo serve --dsn "$NILEGEO_TEST_DSN" --port 8000 &
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 1; done
+          curl -sf 'localhost:8000/v1/near?lon=31.2357&lat=30.0444&collection=hospitals&radius_km=5' | jq -e '.numberReturned > 0'
+      - name: Validate STAC
+        run: |
+          for f in $(find data/stac -name '*.json'); do stac-validator validate "$f" > /dev/null || exit 1; done
+      - name: Build the static site
+        run: |
+          nilegeo site --out _site
+          test -f _site/index.html && test -f _site/stac/catalog.json
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t nilegeo:ci .
+      - name: Run container and query the API
+        run: |
+          docker run -d --name api -p 8000:8000 nilegeo:ci
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 1; done
+          curl -sf localhost:8000/health | jq -e '.status == "ok" and .backend == "geoparquet+duckdb"'
+          curl -sf 'localhost:8000/v1/near?lon=31.2357&lat=30.0444&collection=hospitals&radius_km=2' | jq -e '.numberReturned > 0'
+      - name: Compose file is valid
+        run: docker compose --profile postgis config -q

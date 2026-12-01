@@ -1,0 +1,92 @@
+{
+  "dataset_version": "d8a585b91c68",
+  "layers": [
+    {
+      "layer": "populated_places",
+      "features_read": 7342,
+      "features_kept": 346,
+      "outside_region": 6996,
+      "geometries_repaired": 0,
+      "rejected": {},
+      "warnings": {}
+    },
+    {
+      "layer": "rivers",
+      "features_read": 1455,
+      "features_kept": 66,
+      "outside_region": 1383,
+      "geometries_repaired": 0,
+      "rejected": {
+        "missing_required_field": 5,
+        "empty_geometry": 1
+      },
+      "warnings": {}
+    },
+    {
+      "layer": "lakes",
+      "features_read": 1355,
+      "features_kept": 29,
+      "outside_region": 1323,
+      "geometries_repaired": 2,
+      "rejected": {
+        "missing_required_field": 3
+      },
+      "warnings": {}
+    },
+    {
+      "layer": "admin1",
+      "features_read": 4596,
+      "features_kept": 310,
+      "outside_region": 4286,
+      "geometries_repaired": 1,
+      "rejected": {},
+      "warnings": {}
+    },
+    {
+      "layer": "airports",
+      "features_read": 893,
+      "features_kept": 29,
+      "outside_region": 864,
+      "geometries_repaired": 0,
+      "rejected": {},
+      "warnings": {}
+    },
+    {
+      "layer": "ports",
+      "features_read": 1081,
+      "features_kept": 16,
+      "outside_region": 1065,
+      "geometries_repaired": 0,
+      "rejected": {},
+      "warnings": {}
+    },
+    {
+      "layer": "hospitals",
+      "features_read": 636,
+      "features_kept": 587,
+      "outside_region": 0,
+      "geometries_repaired": 0,
+      "rejected": {
+        "missing_required_field": 49
+      },
+      "warnings": {
+        "name_from_other_tag": 8,
+        "geometry_from_way_or_relation_center": 263
+      }
+    },
+    {
+      "layer": "railway_stations",
+      "features_read": 527,
+      "features_kept": 406,
+      "outside_region": 0,
+      "geometries_repaired": 0,
+      "rejected": {
+        "missing_required_field": 121
+      },
+      "warnings": {
+        "name_from_other_tag": 13,
+        "geometry_from_way_or_relation_center": 48
+      }
+    }
+  ]
+}

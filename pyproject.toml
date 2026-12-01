@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nilegeo"
+version = "0.2.0"
+description = "Nile Basin open geodata platform: reproducible ingest, validation, GeoParquet, STAC catalog and a versioned feature API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["fastapi>=0.110", "uvicorn>=0.27", "pyarrow>=14", "shapely>=2.0", "duckdb>=0.10", "httpx>=0.26"]
+
+[project.optional-dependencies]
+postgis = ["psycopg[binary,pool]>=3.1"]
+orchestration = ["dagster>=1.7", "dagster-webserver>=1.7"]
+dev = ["pytest>=8", "psycopg[binary,pool]>=3.1", "schemathesis>=4", "stac-validator>=3"]
+
+[project.scripts]
+nilegeo = "nilegeo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

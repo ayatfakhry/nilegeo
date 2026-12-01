@@ -1,0 +1,72 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "ports",
+  "title": "Ports",
+  "description": "Ports.",
+  "license": "CC0-1.0",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          30.167657,
+          -4.053056,
+          43.13563,
+          31.466667
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-12-01T20:09:15Z",
+          null
+        ]
+      ]
+    }
+  },
+  "providers": [
+    {
+      "name": "Natural Earth",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.naturalearthdata.com"
+    }
+  ],
+  "summaries": {
+    "nilegeo:dataset_version": [
+      "d8a585b91c68"
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ports-item.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "title": "Natural Earth licence (CC0-1.0)"
+    }
+  ]
+}

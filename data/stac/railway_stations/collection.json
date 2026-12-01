@@ -1,0 +1,72 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "railway_stations",
+  "title": "Railway and metro stations (OpenStreetMap, Egypt)",
+  "description": "Stations mapped in OpenStreetMap inside Egypt, including Cairo metro. Completeness varies.",
+  "license": "ODbL-1.0",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          25.1460704,
+          23.9722411,
+          33.0076443,
+          31.5723799
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-12-01T20:09:15Z",
+          null
+        ]
+      ]
+    }
+  },
+  "providers": [
+    {
+      "name": "OpenStreetMap contributors",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "summaries": {
+    "nilegeo:dataset_version": [
+      "d8a585b91c68"
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./railway_stations-item.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "title": "OpenStreetMap contributors licence (ODbL-1.0)"
+    }
+  ]
+}

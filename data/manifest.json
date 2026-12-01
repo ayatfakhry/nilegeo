@@ -1,0 +1,174 @@
+{
+  "region": "Nile Basin",
+  "region_bbox": [
+    21.0,
+    -5.0,
+    44.0,
+    32.0
+  ],
+  "version": "d8a585b91c68",
+  "created": "2026-12-01T20:09:15Z",
+  "layers": {
+    "populated_places": {
+      "rows": 346,
+      "bbox": [
+        21.019947,
+        -4.969582,
+        43.962836,
+        31.951971
+      ],
+      "geometry_types": [
+        "Point"
+      ],
+      "sha256": "d887ed763c75e8e3fcdfd921943df8b32e8f06a9d00b6af6d25c8b6117ecc914",
+      "content_sha256": "6175c26c8dba1f80ca3607cb40bbb11fada4737f3990cce43aedcd7190125459",
+      "bytes": 31927,
+      "path": "parquet/populated_places.parquet",
+      "source": {
+        "name": "Natural Earth",
+        "license": "CC0-1.0"
+      }
+    },
+    "rivers": {
+      "rows": 66,
+      "bbox": [
+        13.184337,
+        -11.249444,
+        45.66741,
+        33.596381
+      ],
+      "geometry_types": [
+        "MultiLineString"
+      ],
+      "sha256": "606698c338d98ce29142465bfe20685092997ccf0048f85a668a29b0dca12d3a",
+      "content_sha256": "176e63f0970dca044f69d35aa56a2a28acb0621e53e91bf7754f17c187158298",
+      "bytes": 128058,
+      "path": "parquet/rivers.parquet",
+      "source": {
+        "name": "Natural Earth",
+        "license": "CC0-1.0"
+      }
+    },
+    "lakes": {
+      "rows": 29,
+      "bbox": [
+        28.834884,
+        -8.801079,
+        42.44893,
+        31.765535
+      ],
+      "geometry_types": [
+        "Polygon"
+      ],
+      "sha256": "a0d55b19d12c2f87101963e6c079ab67b224b319ff4e59e1334105e052b3c68d",
+      "content_sha256": "c6446f0e2a77fe725355c045dd226e3e11a590135473a3dd9dbf687d5eea221a",
+      "bytes": 80090,
+      "path": "parquet/lakes.parquet",
+      "source": {
+        "name": "Natural Earth",
+        "license": "CC0-1.0"
+      }
+    },
+    "admin1": {
+      "rows": 310,
+      "bbox": [
+        15.888019,
+        -13.458351,
+        48.939112,
+        35.158904
+      ],
+      "geometry_types": [
+        "MultiPolygon",
+        "Polygon"
+      ],
+      "sha256": "99f3dac21a47e183653a0666f5fc3cf66cd44cf811fe1a5e1a9f6a2b9830be59",
+      "content_sha256": "c2a9fc52ef7c298cdc40883b790997f5c62aa3de236e5774b7ff87c3c0dace87",
+      "bytes": 602849,
+      "path": "parquet/admin1.parquet",
+      "source": {
+        "name": "Natural Earth",
+        "license": "CC0-1.0"
+      }
+    },
+    "airports": {
+      "rows": 29,
+      "bbox": [
+        25.330271,
+        -4.032653,
+        43.149713,
+        31.974199
+      ],
+      "geometry_types": [
+        "Point"
+      ],
+      "sha256": "9fa8a810f279e8cf3b97b8f585acca8dfb63c891e4209f98743d4a33cd92d575",
+      "content_sha256": "010bdf6fe5fbb58620186716654578204f89bb1853ce0cf377fb3bca18f6978d",
+      "bytes": 6887,
+      "path": "parquet/airports.parquet",
+      "source": {
+        "name": "Natural Earth",
+        "license": "CC0-1.0"
+      }
+    },
+    "ports": {
+      "rows": 16,
+      "bbox": [
+        30.167657,
+        -4.053056,
+        43.13563,
+        31.466667
+      ],
+      "geometry_types": [
+        "Point"
+      ],
+      "sha256": "1d03b65d710546fab64649e33a48374d548d73e6a06e64038fea3433773bc850",
+      "content_sha256": "f13fdd0be3fe9d99e57dfe1b9cd6b1097c2fc97b2c1b638fa3e2ac9ab4ccb32d",
+      "bytes": 4745,
+      "path": "parquet/ports.parquet",
+      "source": {
+        "name": "Natural Earth",
+        "license": "CC0-1.0"
+      }
+    },
+    "hospitals": {
+      "rows": 587,
+      "bbox": [
+        27.2207321,
+        22.3489148,
+        35.4080024,
+        31.5159327
+      ],
+      "geometry_types": [
+        "Point"
+      ],
+      "sha256": "6a15464ec204eb95f35db5152c63927446f36ed650036f3d5eabb3ff96f885ca",
+      "content_sha256": "af4f88be44d80811012e167f1d6deeeec5a6beae917743758c7f2c7de452b125",
+      "bytes": 56704,
+      "path": "parquet/hospitals.parquet",
+      "source": {
+        "name": "OpenStreetMap contributors",
+        "license": "ODbL-1.0"
+      }
+    },
+    "railway_stations": {
+      "rows": 406,
+      "bbox": [
+        25.1460704,
+        23.9722411,
+        33.0076443,
+        31.5723799
+      ],
+      "geometry_types": [
+        "Point"
+      ],
+      "sha256": "666e6d8a605b20b427740e68703afb7963ba26c4b90e8a9a411be3c52e6644c4",
+      "content_sha256": "0c245e30bf7558709961eaf8a41c10fcfec5941b7490e92b91e063d636914d15",
+      "bytes": 37824,
+      "path": "parquet/railway_stations.parquet",
+      "source": {
+        "name": "OpenStreetMap contributors",
+        "license": "ODbL-1.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "rivers-d8a585b91c68",
+  "collection": "rivers",
+  "bbox": [
+    13.184337,
+    -11.249444,
+    45.66741,
+    33.596381
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          13.184337,
+          -11.249444
+        ],
+        [
+          45.66741,
+          -11.249444
+        ],
+        [
+          45.66741,
+          33.596381
+        ],
+        [
+          13.184337,
+          33.596381
+        ],
+        [
+          13.184337,
+          -11.249444
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 66
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/rivers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Rivers and lake centerlines (GeoParquet 1.1)",
+      "file:checksum": "1220606698c338d98ce29142465bfe20685092997ccf0048f85a668a29b0dca12d3a",
+      "file:size": 128058,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "name_en",
+          "type": "string"
+        },
+        {
+          "name": "featurecla",
+          "type": "string"
+        },
+        {
+          "name": "scalerank",
+          "type": "double"
+        },
+        {
+          "name": "rivernum",
+          "type": "int64"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 66
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./rivers-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

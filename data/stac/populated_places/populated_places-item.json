@@ -1,0 +1,127 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "populated_places-d8a585b91c68",
+  "collection": "populated_places",
+  "bbox": [
+    21.019947,
+    -4.969582,
+    43.962836,
+    31.951971
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          21.019947,
+          -4.969582
+        ],
+        [
+          43.962836,
+          -4.969582
+        ],
+        [
+          43.962836,
+          31.951971
+        ],
+        [
+          21.019947,
+          31.951971
+        ],
+        [
+          21.019947,
+          -4.969582
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 346
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/populated_places.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Populated places (GeoParquet 1.1)",
+      "file:checksum": "1220d887ed763c75e8e3fcdfd921943df8b32e8f06a9d00b6af6d25c8b6117ecc914",
+      "file:size": 31927,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "adm0name",
+          "type": "string"
+        },
+        {
+          "name": "adm1name",
+          "type": "string"
+        },
+        {
+          "name": "iso_a2",
+          "type": "string"
+        },
+        {
+          "name": "featurecla",
+          "type": "string"
+        },
+        {
+          "name": "pop_max",
+          "type": "int64"
+        },
+        {
+          "name": "pop_min",
+          "type": "int64"
+        },
+        {
+          "name": "adm0cap",
+          "type": "int64"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 346
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./populated_places-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

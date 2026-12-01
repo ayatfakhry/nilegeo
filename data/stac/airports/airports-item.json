@@ -1,0 +1,119 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "airports-d8a585b91c68",
+  "collection": "airports",
+  "bbox": [
+    25.330271,
+    -4.032653,
+    43.149713,
+    31.974199
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          25.330271,
+          -4.032653
+        ],
+        [
+          43.149713,
+          -4.032653
+        ],
+        [
+          43.149713,
+          31.974199
+        ],
+        [
+          25.330271,
+          31.974199
+        ],
+        [
+          25.330271,
+          -4.032653
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 29
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/airports.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Airports (GeoParquet 1.1)",
+      "file:checksum": "12209fa8a810f279e8cf3b97b8f585acca8dfb63c891e4209f98743d4a33cd92d575",
+      "file:size": 6887,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "abbrev",
+          "type": "string"
+        },
+        {
+          "name": "iata_code",
+          "type": "string"
+        },
+        {
+          "name": "gps_code",
+          "type": "string"
+        },
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "featurecla",
+          "type": "string"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 29
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./airports-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Default: the API reads the GeoParquet files in ./data (no database).
+#   docker compose up --build api
+# With PostGIS: loads the same layers into a database and serves from it.
+#   docker compose --profile postgis up --build
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    read_only: true
+  db:
+    profiles: ["postgis"]
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_PASSWORD: nilegeo
+      POSTGRES_DB: nile
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d nile"]
+      interval: 3s
+      retries: 20
+  loader:
+    profiles: ["postgis"]
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      NILEGEO_DSN: postgresql://postgres:nilegeo@db:5432/nile
+    command: ["nilegeo", "--data", "/app/data", "load-postgis"]
+  api-postgis:
+    profiles: ["postgis"]
+    build: .
+    ports: ["8001:8000"]
+    depends_on:
+      loader: { condition: service_completed_successfully }
+    environment:
+      NILEGEO_DSN: postgresql://postgres:nilegeo@db:5432/nile

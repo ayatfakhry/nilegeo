@@ -1,0 +1,127 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "admin1-d8a585b91c68",
+  "collection": "admin1",
+  "bbox": [
+    15.888019,
+    -13.458351,
+    48.939112,
+    35.158904
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          15.888019,
+          -13.458351
+        ],
+        [
+          48.939112,
+          -13.458351
+        ],
+        [
+          48.939112,
+          35.158904
+        ],
+        [
+          15.888019,
+          35.158904
+        ],
+        [
+          15.888019,
+          -13.458351
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 310
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/admin1.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "First-level administrative areas (GeoParquet 1.1)",
+      "file:checksum": "122099f3dac21a47e183653a0666f5fc3cf66cd44cf811fe1a5e1a9f6a2b9830be59",
+      "file:size": 602849,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "name_en",
+          "type": "string"
+        },
+        {
+          "name": "admin",
+          "type": "string"
+        },
+        {
+          "name": "iso_a2",
+          "type": "string"
+        },
+        {
+          "name": "iso_3166_2",
+          "type": "string"
+        },
+        {
+          "name": "type_en",
+          "type": "string"
+        },
+        {
+          "name": "region",
+          "type": "string"
+        },
+        {
+          "name": "area_sqkm",
+          "type": "int64"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 310
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./admin1-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

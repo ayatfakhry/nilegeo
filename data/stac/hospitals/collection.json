@@ -1,0 +1,72 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "hospitals",
+  "title": "Hospitals (OpenStreetMap, Egypt)",
+  "description": "Hospitals mapped in OpenStreetMap inside Egypt. Completeness varies by area.",
+  "license": "ODbL-1.0",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.2207321,
+          22.3489148,
+          35.4080024,
+          31.5159327
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-12-01T20:09:15Z",
+          null
+        ]
+      ]
+    }
+  },
+  "providers": [
+    {
+      "name": "OpenStreetMap contributors",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "summaries": {
+    "nilegeo:dataset_version": [
+      "d8a585b91c68"
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./hospitals-item.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "title": "OpenStreetMap contributors licence (ODbL-1.0)"
+    }
+  ]
+}

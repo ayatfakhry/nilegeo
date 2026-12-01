@@ -1,0 +1,107 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "ports-d8a585b91c68",
+  "collection": "ports",
+  "bbox": [
+    30.167657,
+    -4.053056,
+    43.13563,
+    31.466667
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          30.167657,
+          -4.053056
+        ],
+        [
+          43.13563,
+          -4.053056
+        ],
+        [
+          43.13563,
+          31.466667
+        ],
+        [
+          30.167657,
+          31.466667
+        ],
+        [
+          30.167657,
+          -4.053056
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 16
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/ports.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Ports (GeoParquet 1.1)",
+      "file:checksum": "12201d03b65d710546fab64649e33a48374d548d73e6a06e64038fea3433773bc850",
+      "file:size": 4745,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "featurecla",
+          "type": "string"
+        },
+        {
+          "name": "scalerank",
+          "type": "int64"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 16
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./ports-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

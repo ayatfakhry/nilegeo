@@ -1,0 +1,123 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "hospitals-d8a585b91c68",
+  "collection": "hospitals",
+  "bbox": [
+    27.2207321,
+    22.3489148,
+    35.4080024,
+    31.5159327
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          27.2207321,
+          22.3489148
+        ],
+        [
+          35.4080024,
+          22.3489148
+        ],
+        [
+          35.4080024,
+          31.5159327
+        ],
+        [
+          27.2207321,
+          31.5159327
+        ],
+        [
+          27.2207321,
+          22.3489148
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-01T20:09:15Z",
+    "proj:code": "EPSG:4326",
+    "nilegeo:dataset_version": "d8a585b91c68",
+    "nilegeo:feature_count": 587
+  },
+  "assets": {
+    "data": {
+      "href": "../../parquet/hospitals.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Hospitals (OpenStreetMap, Egypt) (GeoParquet 1.1)",
+      "file:checksum": "12206a15464ec204eb95f35db5152c63927446f36ed650036f3d5eabb3ff96f885ca",
+      "file:size": 56704,
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "name_en",
+          "type": "string"
+        },
+        {
+          "name": "name_ar",
+          "type": "string"
+        },
+        {
+          "name": "operator",
+          "type": "string"
+        },
+        {
+          "name": "healthcare",
+          "type": "string"
+        },
+        {
+          "name": "emergency",
+          "type": "string"
+        },
+        {
+          "name": "osm_type",
+          "type": "string"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "table:row_count": 587
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./hospitals-item.json",
+      "type": "application/geo+json"
+    }
+  ]
+}
